@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html style="background:#fff0f5;font-family:sans-serif;text-align:center">
+<body style="display:grid;place-items:center;height:95vh">
+  <div style="background:#fff;padding:2rem;border-radius:1rem;box-shadow:0 9px 20px #0002">
+    <h1>Hey Madamji 💕</h1>
+    <p>You look sooo pretty today 😍</p>
+    <button onclick="location.href='page2.html'" style="background:#ff4d6d;color:#fff;border:none;padding:12px 25px;border-radius:20px;cursor:pointer">
+      Click here 💌
+    </button>
+  </div>
+</body>
+</html>
